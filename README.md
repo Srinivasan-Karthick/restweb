@@ -32,6 +32,11 @@ Publish the website in Localhost.
 
 ## OUTPUT:
 
+![alt text](<Screenshot (14).png>)
+
+![alt text](<Screenshot (15).png>)
+
+![alt text](image.png)
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
